@@ -1,0 +1,12 @@
+{
+  "audit_sha256": "b74115c784cd4d14a31f95a22c524f44b2b35d9466e78c3cb726463872ecd2a2",
+  "audited_at_utc": "2026-12-04T10:56:52Z",
+  "executable_code_files_scanned": 14,
+  "files_scanned": 36,
+  "passed": true,
+  "schema_version": "tax-anyattention.guardrail-audit.v1",
+  "violations": [],
+  "violations_count": 0,
+  "wish_id": "WISH-V3-10",
+  "workspace_dir": "/private/tmp/oss_forge/tax-any-attention"
+}

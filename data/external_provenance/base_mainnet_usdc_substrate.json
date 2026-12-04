@@ -1,0 +1,19 @@
+{
+  "block_number": 65943230,
+  "estimated_erc20_l2_exec_gas_units": 65000,
+  "estimated_l2_exec_fee_usd": 0.00060214,
+  "eth_spot_http_status": 200,
+  "eth_spot_raw_sha256": "91c38caaba770c4a2f04441b5dbb2621c05c02a3f129564094db9cb78eed05b1",
+  "eth_spot_url": "https://api.coinbase.com/v2/prices/ETH-USD/spot",
+  "eth_spot_usd": 1543.955,
+  "fetched_at_utc": "2026-12-04T10:10:19Z",
+  "gas_price_gwei": 0.006,
+  "gas_price_wei": 6000000,
+  "network": "eip155:8453",
+  "rpc_http_status": 200,
+  "rpc_raw_sha256": "71d7069fe084bdd12982377bebc382031cb0a4da527ff6bc1decdfe24cf0feb3",
+  "rpc_url": "https://mainnet.base.org",
+  "usdc_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "usdc_decimals": 6,
+  "usdc_symbol": "USDC"
+}

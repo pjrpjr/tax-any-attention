@@ -1,0 +1,121 @@
+{
+  "benchmark_passed": true,
+  "benchmark_sha256": "f2e5064f9b40ad1c38599332715334146fc75cf9d15bd59d9d174ef5afbc2118",
+  "corpus_mechanism_benchmark": {
+    "all_corpus_invariants_proved": true,
+    "calibrated_live_l2_gas_usd": 0.00060214,
+    "calibrated_live_llm_cost_250tok_usd": 6.5e-05,
+    "corpus_replay_merkle_sha256": "e6d2ea8d0ece94d12e9a564361b313fe761408c53505fe5b4cab61e6d7678ec5",
+    "kernel_vs_static_paywall_ham_friction_reduction_x": 19.8394,
+    "mechanisms": {
+      "static_non_refundable_paywall": {
+        "ham_effective_refund_rate": 0.0,
+        "ham_mean_effective_cost_usd": 2.050602,
+        "ham_mean_profit_per_msg_usd": 241.3718,
+        "ham_messages": 4827,
+        "ham_total_unrefunded_tax_usd": 9654.0,
+        "mechanism": "static_non_refundable_paywall",
+        "recipient_spam_treasury_usd": 1494.0,
+        "spam_messages": 747,
+        "spammer_deterred": true,
+        "spammer_mean_profit_per_msg_usd": -1.947064,
+        "spammer_total_profit_usd": -1454.4566
+      },
+      "static_refundable_stake_lambda0": {
+        "ham_effective_refund_rate": 0.97369,
+        "ham_mean_effective_cost_usd": 0.10336,
+        "ham_mean_profit_per_msg_usd": 243.3191,
+        "ham_messages": 4827,
+        "ham_total_unrefunded_tax_usd": 254.0,
+        "mechanism": "static_refundable_stake_lambda0",
+        "recipient_spam_treasury_usd": 1468.0,
+        "spam_messages": 747,
+        "spammer_deterred": true,
+        "spammer_mean_profit_per_msg_usd": -1.912258,
+        "spammer_total_profit_usd": -1428.4566
+      },
+      "tax_anyattention_1mm_kernel": {
+        "ham_effective_refund_rate": 0.97369,
+        "ham_mean_effective_cost_usd": 0.10336,
+        "ham_mean_profit_per_msg_usd": 243.3191,
+        "ham_messages": 4827,
+        "ham_total_unrefunded_tax_usd": 254.0,
+        "mechanism": "tax_anyattention_1mm_kernel",
+        "recipient_spam_treasury_usd": 811705.1338,
+        "spam_messages": 747,
+        "spammer_deterred": true,
+        "spammer_mean_profit_per_msg_usd": -1086.567055,
+        "spammer_total_profit_usd": -811665.5904
+      },
+      "unpriced_legacy_inbox": {
+        "ham_effective_refund_rate": 0.0,
+        "ham_mean_effective_cost_usd": 0.05,
+        "ham_mean_profit_per_msg_usd": 243.3724,
+        "ham_messages": 4827,
+        "ham_total_unrefunded_tax_usd": 0.0,
+        "mechanism": "unpriced_legacy_inbox",
+        "recipient_spam_treasury_usd": 0.0,
+        "spam_messages": 747,
+        "spammer_deterred": false,
+        "spammer_mean_profit_per_msg_usd": 0.053538,
+        "spammer_total_profit_usd": 39.9932
+      }
+    }
+  },
+  "external_corpus_provenance": {
+    "dataset_name": "UCI SMS Spam Collection (SMSSpamCollection / sms.tsv)",
+    "ham_count": 4827,
+    "http_status": 200,
+    "mean_ham_chars": 71.44,
+    "mean_spam_chars": 138.63,
+    "raw_bytes": 477907,
+    "raw_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+    "sealed_at_utc": "2026-12-04T10:29:18Z",
+    "source_url": "https://raw.githubusercontent.com/justmarkham/pycon-2016-tutorial/master/data/sms.tsv",
+    "spam_count": 747,
+    "spam_share_pct": 13.4015,
+    "total_messages": 5574
+  },
+  "generated_at_utc": "2026-12-04T10:29:43Z",
+  "kernel_performance_benchmark": {
+    "congestion_curve_decimal50": {
+      "iterations": 5000,
+      "ops_per_sec": 6909.6,
+      "p50_us": 37.5,
+      "p95_us": 283.38,
+      "p99_us": 2175.62
+    },
+    "ed25519_pure_python_rfc8032": {
+      "samples": 40,
+      "sign_p50_ms": 9.869,
+      "sign_p95_ms": 40.872,
+      "verify_p50_ms": 10.491,
+      "verify_p95_ms": 34.949
+    },
+    "hashcash_hc2_12bit": {
+      "mean_attempts": 3667.2,
+      "mint_p50_ms": 5.049,
+      "mint_p95_ms": 20.585,
+      "samples": 30,
+      "verify_p50_us": 17.62
+    },
+    "live_http402_roundtrip": {
+      "p50_ms": 12.214,
+      "p95_ms": 33.834,
+      "p99_ms": 121.028,
+      "requests": 30
+    },
+    "sqlite_wal_hashchain_stress": {
+      "audit_ok": true,
+      "chain_tip_hash": "c9a5eeced3784e31978256543689963209e7d26fbeb03fafcf399d2f6c215507",
+      "conservation_delta_micro_usd": 0,
+      "elapsed_seconds": 15.604,
+      "full_cycles_per_sec": 7.69,
+      "real_messages_processed": 120,
+      "signed_receipts_sealed": 240
+    }
+  },
+  "linked_external_provenance_manifest_sha256": "387dde7df89f218344655f414dfff76df1b60f389562628db246fd7a99146fdd",
+  "schema_version": "tax-anyattention.gen3-benchmark-proof.v1",
+  "wish_id": "WISH-V3-10"
+}

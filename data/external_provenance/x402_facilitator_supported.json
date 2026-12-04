@@ -1,0 +1,100 @@
+{
+  "fetched_at_utc": "2026-12-04T10:10:14Z",
+  "http_status": 200,
+  "raw_bytes": 1857,
+  "raw_sha256": "057ec90802fad6220d333ad9507f592d32807d4770910f91ef2e4c0f05fa2850",
+  "source_url": "https://x402.org/facilitator/supported",
+  "supported_kinds": [
+    {
+      "network": "eip155:84532",
+      "scheme": "exact",
+      "x402Version": 2
+    },
+    {
+      "extra": {
+        "facilitatorAddress": "0xd407e409E34E0b9afb99EcCeb609bDbcD5e7f1bf"
+      },
+      "network": "eip155:84532",
+      "scheme": "upto",
+      "x402Version": 2
+    },
+    {
+      "network": "eip155:84532",
+      "scheme": "batch-settlement",
+      "x402Version": 2
+    },
+    {
+      "extra": {
+        "features": {
+          "smartWalletSupported": true
+        },
+        "feePayer": "CKPKJWNdJEqa81x7CkZ14BVPiY6y16Sxs7owznqtWYp5",
+        "transactionVersions": [
+          0,
+          1
+        ]
+      },
+      "network": "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1",
+      "scheme": "exact",
+      "x402Version": 2
+    },
+    {
+      "extra": {
+        "feePayer": "G7QWRIJODICBDG6JAVXNKHNTCKTBJZBXTSCGQLSMXSCIKEJ5SNFPEJSFQQ"
+      },
+      "network": "algorand:SGO1GKSzyE7IEPItTxCByw9x8FmnrCDe",
+      "scheme": "exact",
+      "x402Version": 2
+    },
+    {
+      "extra": {
+        "feePayer": "0x1be1a717b48c46c83a2a6a53205aff6123610961560b2b08968a344c4da24b1e"
+      },
+      "network": "aptos:2",
+      "scheme": "exact",
+      "x402Version": 2
+    },
+    {
+      "extra": {
+        "areFeesSponsored": true
+      },
+      "network": "stellar:testnet",
+      "scheme": "exact",
+      "x402Version": 2
+    },
+    {
+      "extra": {
+        "feePayer": "0.0.9185802"
+      },
+      "network": "hedera:testnet",
+      "scheme": "exact",
+      "x402Version": 2
+    },
+    {
+      "extra": {
+        "areFeesSponsored": false
+      },
+      "network": "xrpl:1",
+      "scheme": "exact",
+      "x402Version": 2
+    },
+    {
+      "network": "base-sepolia",
+      "scheme": "exact",
+      "x402Version": 1
+    },
+    {
+      "extra": {
+        "feePayer": "CKPKJWNdJEqa81x7CkZ14BVPiY6y16Sxs7owznqtWYp5",
+        "transactionVersions": [
+          0,
+          1
+        ]
+      },
+      "network": "solana-devnet",
+      "scheme": "exact",
+      "x402Version": 1
+    }
+  ],
+  "supported_kinds_count": 11
+}

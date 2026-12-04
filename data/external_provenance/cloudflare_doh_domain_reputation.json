@@ -1,0 +1,125 @@
+{
+  "domains_probed": 6,
+  "non_sending_null_mx_count": 1,
+  "records": [
+    {
+      "attestation_sha256": "00041e1acd2fa20b660e4cbd2ffe146ce35697e51758633228aa59c83fd3993f",
+      "dmarc_pct": 100,
+      "dmarc_policy": "quarantine",
+      "dmarc_record": "v=DMARC1; p=quarantine; sp=reject; pct=100; rua=mailto:dmarc@github.com; ruf=mailto:dmarc@github.com; fo=1",
+      "domain": "github.com",
+      "has_mx": true,
+      "has_spf": true,
+      "is_null_mx": false,
+      "mx_records": [
+        "0 github-com.mail.protection.outlook.com."
+      ],
+      "posture_tier": "strict_auth",
+      "probe_error": "",
+      "probed_at_utc": "2026-12-04T10:10:34Z",
+      "spf_record": "v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all"
+    },
+    {
+      "attestation_sha256": "d274cbf71a054721aaa3f0cdf382e2a827c787202deb11c0a94a385be4d8fb47",
+      "dmarc_pct": 100,
+      "dmarc_policy": "reject",
+      "dmarc_record": "v=DMARC1; p=reject; pct=100; fo=1; rua=mailto:dmarc-reports@stripe.com; ruf=mailto:dmarc-forensics@stripe.com;",
+      "domain": "stripe.com",
+      "has_mx": true,
+      "has_spf": true,
+      "is_null_mx": false,
+      "mx_records": [
+        "10 aspmx.l.google.com.",
+        "20 alt1.aspmx.l.google.com.",
+        "20 alt2.aspmx.l.google.com.",
+        "30 aspmx2.googlemail.com.",
+        "30 aspmx3.googlemail.com."
+      ],
+      "posture_tier": "strict_auth",
+      "probe_error": "",
+      "probed_at_utc": "2026-12-04T10:10:34Z",
+      "spf_record": "v=spf1 ip4:198.2.180.60/32 ip4:13.111.2.227/32 include:spf1.stripe.com include:greenhouse-outbound-mail.stripe.com include:_spf.qualtrics.com ~all"
+    },
+    {
+      "attestation_sha256": "17b323c920e0b219a25d2df425545945837b9a2f7d945596386f48cd21494b57",
+      "dmarc_pct": 100,
+      "dmarc_policy": "reject",
+      "dmarc_record": "v=DMARC1; p=reject; sp=reject; adkim=r; aspf=r; pct=100; rua=mailto:a1c47f179bc04efd8ee4dcd4d85dfc65@dmarc-reports.cloudflare.net,mailto:rua@cloudflare.com",
+      "domain": "cloudflare.com",
+      "has_mx": true,
+      "has_spf": true,
+      "is_null_mx": false,
+      "mx_records": [
+        "5 mxa-canary.global.inbound.cf-emailsecurity.net.",
+        "5 mxb-canary.global.inbound.cf-emailsecurity.net.",
+        "10 mxa.global.inbound.cf-emailsecurity.net.",
+        "10 mxb.global.inbound.cf-emailsecurity.net."
+      ],
+      "posture_tier": "strict_auth",
+      "probe_error": "",
+      "probed_at_utc": "2026-12-04T10:10:34Z",
+      "spf_record": "v=spf1 ip4:199.15.212.0/22 ip4:173.245.48.0/20 include:_spf.google.com include:spf1.mcsv.net include:spf.mandrillapp.com include:mail.zendesk.com include:stspg-customer.com include:_spf.salesforce.com -all"
+    },
+    {
+      "attestation_sha256": "317411641504069dac95e4aa9ced70b1dd6fb8cf6cad3b0dd9ef6b27c671ae9a",
+      "dmarc_pct": 100,
+      "dmarc_policy": "reject",
+      "dmarc_record": "v=DMARC1; p=reject; sp=reject; rua=mailto:f0cef134490d4d43b9c134fc3c2a3481@dmarc-reports.cloudflare.net,mailto:dmarc-reports@anthropic.com; ruf=mailto:dmarc-reports@anthropic.com; fo=1",
+      "domain": "anthropic.com",
+      "has_mx": true,
+      "has_spf": true,
+      "is_null_mx": false,
+      "mx_records": [
+        "1 aspmx.l.google.com.",
+        "10 alt3.aspmx.l.google.com.",
+        "10 alt4.aspmx.l.google.com.",
+        "5 alt1.aspmx.l.google.com.",
+        "5 alt2.aspmx.l.google.com."
+      ],
+      "posture_tier": "strict_auth",
+      "probe_error": "",
+      "probed_at_utc": "2026-12-04T10:10:34Z",
+      "spf_record": "v=spf1 include:_spf.google.com ~all"
+    },
+    {
+      "attestation_sha256": "bafb650451c9ed97abefad89693297e2f91fd58d77efd053ce988cf942278efc",
+      "dmarc_pct": 100,
+      "dmarc_policy": "reject",
+      "dmarc_record": "v=DMARC1; p=reject; rua=mailto:tdfyvl0n@ag.dmarcian.com; ruf=mailto:tdfyvl0n@fr.dmarcian.com; fo=1; aspf=r",
+      "domain": "openai.com",
+      "has_mx": true,
+      "has_spf": true,
+      "is_null_mx": false,
+      "mx_records": [
+        "1 aspmx.l.google.com.",
+        "5 alt1.aspmx.l.google.com.",
+        "10 alt3.aspmx.l.google.com.",
+        "5 alt2.aspmx.l.google.com.",
+        "10 alt4.aspmx.l.google.com."
+      ],
+      "posture_tier": "strict_auth",
+      "probe_error": "",
+      "probed_at_utc": "2026-12-04T10:10:34Z",
+      "spf_record": "v=spf1 include:_spf.google.com include:spf.protection.outlook.com include:8050860.spf04.hubspotemail.net include:mktomail.com include:spf_c.oraclecloud.com -all"
+    },
+    {
+      "attestation_sha256": "d1f54b55a29329574ddf52f3c249bff54508e7a33f12d2ecff0c44477d02ce34",
+      "dmarc_pct": 100,
+      "dmarc_policy": "reject",
+      "dmarc_record": "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s",
+      "domain": "example.com",
+      "has_mx": false,
+      "has_spf": false,
+      "is_null_mx": true,
+      "mx_records": [
+        "0 ."
+      ],
+      "posture_tier": "non_sending_null_mx",
+      "probe_error": "",
+      "probed_at_utc": "2026-12-04T10:10:34Z",
+      "spf_record": "v=spf1 -all"
+    }
+  ],
+  "resolver": "https://mozilla.cloudflare-dns.com/dns-query (failover: cloudflare-dns.com, dns.google, dns.alidns.com)",
+  "strict_auth_count": 5
+}

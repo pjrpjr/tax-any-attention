@@ -1,0 +1,116 @@
+{
+  "assumption_tokens": {
+    "completion_tokens": 250,
+    "prompt_tokens": 150
+  },
+  "cheapest_15_paid_models": [
+    {
+      "completion_usd_per_1m_tokens": 0.0,
+      "cost_per_250tok_spam_msg_usd": 6e-06,
+      "model_id": "scaledown/summarize",
+      "prompt_usd_per_1m_tokens": 0.04
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.0,
+      "cost_per_250tok_spam_msg_usd": 6e-06,
+      "model_id": "scaledown/extract",
+      "prompt_usd_per_1m_tokens": 0.04
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.04,
+      "cost_per_250tok_spam_msg_usd": 1.15e-05,
+      "model_id": "upstage/solar-mini-4-5",
+      "prompt_usd_per_1m_tokens": 0.01
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.03,
+      "cost_per_250tok_spam_msg_usd": 1.185e-05,
+      "model_id": "mistralai/mistral-nemo",
+      "prompt_usd_per_1m_tokens": 0.029
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.05,
+      "cost_per_250tok_spam_msg_usd": 1.85e-05,
+      "model_id": "sao10k/l3-lunaris-8b",
+      "prompt_usd_per_1m_tokens": 0.04
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.063,
+      "cost_per_250tok_spam_msg_usd": 1.89e-05,
+      "model_id": "inclusionai/ling-3.0-flash",
+      "prompt_usd_per_1m_tokens": 0.021
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.068,
+      "cost_per_250tok_spam_msg_usd": 2.045e-05,
+      "model_id": "z-ai/glm-5.3-flash:batch",
+      "prompt_usd_per_1m_tokens": 0.023
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.0815,
+      "cost_per_250tok_spam_msg_usd": 2.571e-05,
+      "model_id": "~z-ai/glm-flash-latest",
+      "prompt_usd_per_1m_tokens": 0.0356
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.08,
+      "cost_per_250tok_spam_msg_usd": 2.75e-05,
+      "model_id": "mistralai/mistral-small-24b-instruct-2501",
+      "prompt_usd_per_1m_tokens": 0.05
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.08,
+      "cost_per_250tok_spam_msg_usd": 2.75e-05,
+      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "prompt_usd_per_1m_tokens": 0.05
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.075,
+      "cost_per_250tok_spam_msg_usd": 3e-05,
+      "model_id": "mistralai/ministral-8b-2512:batch",
+      "prompt_usd_per_1m_tokens": 0.075
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.112,
+      "cost_per_250tok_spam_msg_usd": 3.16e-05,
+      "model_id": "openai/gpt-oss-20b:batch",
+      "prompt_usd_per_1m_tokens": 0.024
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.1,
+      "cost_per_250tok_spam_msg_usd": 3.25e-05,
+      "model_id": "google/gemma-3-4b-it",
+      "prompt_usd_per_1m_tokens": 0.05
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.13,
+      "cost_per_250tok_spam_msg_usd": 3.7e-05,
+      "model_id": "qwen/qwen3.7-flash",
+      "prompt_usd_per_1m_tokens": 0.03
+    },
+    {
+      "completion_usd_per_1m_tokens": 0.136,
+      "cost_per_250tok_spam_msg_usd": 3.844e-05,
+      "model_id": "openai/gpt-oss-120b:batch",
+      "prompt_usd_per_1m_tokens": 0.0296
+    }
+  ],
+  "cost_per_spam_msg_usd": {
+    "median_paid": 0.00061563,
+    "min_paid": 6e-06,
+    "p10_paid": 6.5e-05,
+    "p25_paid": 0.00017125,
+    "p90_paid": 0.0056
+  },
+  "fetched_at_utc": "2026-12-04T10:08:57Z",
+  "free_tier_models_count": 15,
+  "http_status": 200,
+  "paid_models_at_or_below_0_0001_usd": 70,
+  "paid_models_at_or_below_0_001_usd": 255,
+  "paid_models_count": 444,
+  "pct_paid_models_le_0_0001_usd": 15.77,
+  "raw_bytes": 919517,
+  "raw_sha256": "7a438ad9cab8254436870c86a24b5a2921463e7fe351604a46b272384fd1b053",
+  "source_url": "https://openrouter.ai/api/v1/models",
+  "total_models_listed": 468
+}

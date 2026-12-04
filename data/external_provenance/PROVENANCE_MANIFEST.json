@@ -1,0 +1,28 @@
+{
+  "artifact_sha256": {
+    "base_mainnet_usdc_substrate.json": "deb09d361d10aab19eba0ea25674ca224e654a198a8d91f96b58cce64935ecb4",
+    "cloudflare_doh_domain_reputation.json": "e2628e93d6a0e6ddf49da022e9f363647323817bd20b733f52ff27fe06530b63",
+    "github_coinbase_x402.json": "b92a6d2831faa7dc3acf3c1619b07b8a68932e83c003f84d3e4548c80f3b35d3",
+    "openrouter_llm_pricing.json": "f2083164a49960da33954901a286a436647a72e904211a9c8c87b425b7f4ad54",
+    "x402_facilitator_supported.json": "f7450e8a35a2a9fae1f214f4d683a83826df97d02b397363ec17be3ac703d403"
+  },
+  "manifest_sha256": "387dde7df89f218344655f414dfff76df1b60f389562628db246fd7a99146fdd",
+  "schema_version": "tax-anyattention.external-provenance.v1",
+  "sealed_at_utc": "2026-12-04T10:11:06Z",
+  "summary": {
+    "base_est_l2_exec_fee_usd": 0.00060214,
+    "base_mainnet_block": 65943230,
+    "base_usdc_decimals": 6,
+    "doh_domains_probed": 6,
+    "doh_non_sending_null_mx_count": 1,
+    "doh_strict_auth_count": 5,
+    "github_x402_stars": 188,
+    "openrouter_free_models": 15,
+    "openrouter_median_spam_msg_usd": 0.00061563,
+    "openrouter_models_le_0_0001_usd": 70,
+    "openrouter_p10_spam_msg_usd": 6.5e-05,
+    "openrouter_paid_models": 444,
+    "x402_supported_kinds_count": 11
+  },
+  "wish_id": "WISH-V3-10"
+}

@@ -1,0 +1,287 @@
+{
+  "all_receipts_verified_offline": true,
+  "bundle_sha256": "2609697a3b805b4c3f2ada6f84538e9fe3b17a538ed82182adb601b6ff0339e7",
+  "executed_at_utc": "2026-12-04T02:54:18Z",
+  "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+  "ledger_audit": {
+    "active_queue_depth": 0,
+    "chain_tip_hash": "34a96f5eec9b1924bdf9c8f430e07133e46f6f1720c816637edc5a72156d4fc9",
+    "conservation_delta_micro_usd": 0,
+    "errors": [],
+    "events_checked": 6,
+    "ok": true,
+    "total_credited_micro_usd": 2000000,
+    "total_forfeited_micro_usd": 2570000,
+    "total_pending_micro_usd": 0,
+    "total_refunded_micro_usd": 0,
+    "total_sla_refunded_micro_usd": 2000000,
+    "total_staked_micro_usd": 6570000
+  },
+  "receipt_chain": [
+    {
+      "amount_micro_usd": 2000000,
+      "amount_usd_exact": "2.000000",
+      "created_at_unix": 1796352857,
+      "event_hash": "12ca0c65f7a3e23ca6d37173df3dab6dd8d2f802ad81c20745e3cbe4e29e16ed",
+      "event_type": "ADMISSION",
+      "gate_key_id": "tax-gate-gen1-ed25519",
+      "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+      "gate_signature_hex": "78cb227dec1339b953c1311e7f2b3fc10f1808e4102c4b310adc69e96e44f638c8d9c8e0de486ab46efa14217a03bbddea13f3c355c461c3b33850acc5224206",
+      "metadata": {
+        "initial_status": "ADMITTED_PENDING_TRIAGE",
+        "payer_identity": "0x1111111111111111111111111111111111111111",
+        "queue_depth_at_admission": 0,
+        "quote_id": "qt_8753da48e2e18bea8065d255",
+        "reputation": {
+          "domain_posture": null,
+          "forfeit_strikes": 0,
+          "is_allowlisted": false,
+          "reason": "cold_sender_standard",
+          "reputation_multiplier": 1.0,
+          "sender_domain": "github.com",
+          "sender_id": "alice@github.com",
+          "valuable_history": 0
+        },
+        "required_hashcash_bits": 12,
+        "required_postage_micro_usd": 2000000,
+        "sla_deadline_unix": 1796356457,
+        "verification_detail": "x402_v2_exact_ed25519_verified:2.000000usd"
+      },
+      "payload_sha256": "19e64591c8f9260fd246a52ddad8f0a8402101f1b6b6a1299246b7f6bf1d18d0",
+      "postage_id": "pst_a0c65780ac729b25866d4aaa",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "proof_sha256": "b6213455c6b7c88f942bcb1b56473545c6a2500e0aac133ee0f61ea7517fb2a2",
+      "rail": "x402_base_usdc",
+      "recipient_id": "founder@sovereign.example",
+      "schema_version": "tax-anyattention.receipt.v1",
+      "sender_id": "alice@github.com",
+      "seq": 1
+    },
+    {
+      "amount_micro_usd": 2570000,
+      "amount_usd_exact": "2.570000",
+      "created_at_unix": 1796352857,
+      "event_hash": "59f0836e0619b44b136da4933f3bdcf0de5093eecaf7fc6287382b63aa096984",
+      "event_type": "ADMISSION",
+      "gate_key_id": "tax-gate-gen1-ed25519",
+      "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+      "gate_signature_hex": "27146b8ea43e8aef798b499c644ade33300a630e468f874a95f7dfa117d86598a6343911eeb05b7f38f194d2be751527c31d91c64264a6c1c92ba37f27300509",
+      "metadata": {
+        "initial_status": "ADMITTED_PENDING_TRIAGE",
+        "payer_identity": "spraybot@cold-outreach.invalid",
+        "queue_depth_at_admission": 1,
+        "quote_id": "qt_d1938b92ccbf4722a235a6b0",
+        "reputation": {
+          "domain_posture": null,
+          "forfeit_strikes": 0,
+          "is_allowlisted": false,
+          "reason": "cold_sender_standard",
+          "reputation_multiplier": 1.0,
+          "sender_domain": "cold-outreach.invalid",
+          "sender_id": "spraybot@cold-outreach.invalid",
+          "valuable_history": 0
+        },
+        "required_hashcash_bits": 12,
+        "required_postage_micro_usd": 2568051,
+        "sla_deadline_unix": 1796356457,
+        "verification_detail": "creem_mor_hmac_verified:257cents"
+      },
+      "payload_sha256": "af2e39bddafadb2f3d6012718ff599bad96e7f0d8ff7f0dc1a65a071d8e6789a",
+      "postage_id": "pst_a87782817e2374a742fe5f31",
+      "prev_hash": "12ca0c65f7a3e23ca6d37173df3dab6dd8d2f802ad81c20745e3cbe4e29e16ed",
+      "proof_sha256": "ed62f5cce5d104e3e62d09f52d821077859ab768c33545a43d8f4735bc6e49e3",
+      "rail": "creem_pass",
+      "recipient_id": "founder@sovereign.example",
+      "schema_version": "tax-anyattention.receipt.v1",
+      "sender_id": "spraybot@cold-outreach.invalid",
+      "seq": 2
+    },
+    {
+      "amount_micro_usd": 2000000,
+      "amount_usd_exact": "2.000000",
+      "created_at_unix": 1796352857,
+      "event_hash": "8e592be224d8d068e081781b200460f0db5aad9ee59ad3d63abb1cdc1715872a",
+      "event_type": "CREDIT_REFUND",
+      "gate_key_id": "tax-gate-gen1-ed25519",
+      "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+      "gate_signature_hex": "c978bbd3c60144a1241e91306bde0d5b0868148258024db3f5c157933301d0c0a7ba11db70330655ba5a186e2977e390372b2ab0c16ec277d1e629562d54c004",
+      "metadata": {
+        "admission_receipt_hash": "12ca0c65f7a3e23ca6d37173df3dab6dd8d2f802ad81c20745e3cbe4e29e16ed",
+        "reason": "Verified critical vulnerability report",
+        "refund_mode": "credit",
+        "settlement_status": "CREDITED",
+        "verdict": "VALUABLE"
+      },
+      "payload_sha256": "19e64591c8f9260fd246a52ddad8f0a8402101f1b6b6a1299246b7f6bf1d18d0",
+      "postage_id": "pst_a0c65780ac729b25866d4aaa",
+      "prev_hash": "59f0836e0619b44b136da4933f3bdcf0de5093eecaf7fc6287382b63aa096984",
+      "proof_sha256": "b6213455c6b7c88f942bcb1b56473545c6a2500e0aac133ee0f61ea7517fb2a2",
+      "rail": "x402_base_usdc",
+      "recipient_id": "founder@sovereign.example",
+      "schema_version": "tax-anyattention.receipt.v1",
+      "sender_id": "alice@github.com",
+      "seq": 3
+    },
+    {
+      "amount_micro_usd": 2570000,
+      "amount_usd_exact": "2.570000",
+      "created_at_unix": 1796352857,
+      "event_hash": "7ad95520ed7cb02883cca1fc75ac82ede095dcd2cfa8bc4e2c20aa429918c8b0",
+      "event_type": "FORFEIT",
+      "gate_key_id": "tax-gate-gen1-ed25519",
+      "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+      "gate_signature_hex": "8b6458f9b99f3fd4f2fa9c7caa87135884ab314cb36bcd59b5c93feb0377639fde22abe686aa2a6f08d26bb59af6c5e8116c07dc9eab2931d654c786b3ff3d04",
+      "metadata": {
+        "admission_receipt_hash": "59f0836e0619b44b136da4933f3bdcf0de5093eecaf7fc6287382b63aa096984",
+        "reason": "Unsolicited mass cold outreach",
+        "refund_mode": "n/a",
+        "settlement_status": "FORFEITED",
+        "verdict": "NOISE_SPAM"
+      },
+      "payload_sha256": "af2e39bddafadb2f3d6012718ff599bad96e7f0d8ff7f0dc1a65a071d8e6789a",
+      "postage_id": "pst_a87782817e2374a742fe5f31",
+      "prev_hash": "8e592be224d8d068e081781b200460f0db5aad9ee59ad3d63abb1cdc1715872a",
+      "proof_sha256": "ed62f5cce5d104e3e62d09f52d821077859ab768c33545a43d8f4735bc6e49e3",
+      "rail": "creem_pass",
+      "recipient_id": "founder@sovereign.example",
+      "schema_version": "tax-anyattention.receipt.v1",
+      "sender_id": "spraybot@cold-outreach.invalid",
+      "seq": 4
+    },
+    {
+      "amount_micro_usd": 2000000,
+      "amount_usd_exact": "2.000000",
+      "created_at_unix": 1796352857,
+      "event_hash": "9cf2a7832814ecd7cd2acfd43b1f56b8a1013d796621c1670d338ce8e392ac33",
+      "event_type": "ADMISSION",
+      "gate_key_id": "tax-gate-gen1-ed25519",
+      "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+      "gate_signature_hex": "3c48bcc633dc0c4879201ea7a833617e590b42225364cb766763d57b52b334c74135296bd1d0c71e8f1302eb352928456573be1aad3ab542767f7696ea87910e",
+      "metadata": {
+        "initial_status": "ADMITTED_PENDING_TRIAGE",
+        "payer_identity": "ed25519:d759793bbc13a281",
+        "queue_depth_at_admission": 0,
+        "quote_id": "qt_26a6d0fbd4d93de0596fb2af",
+        "reputation": {
+          "domain_posture": null,
+          "forfeit_strikes": 0,
+          "is_allowlisted": false,
+          "reason": "cold_sender_standard",
+          "reputation_multiplier": 1.0,
+          "sender_domain": "github.com",
+          "sender_id": "alice@github.com",
+          "valuable_history": 1
+        },
+        "required_hashcash_bits": 12,
+        "required_postage_micro_usd": 2000000,
+        "sla_deadline_unix": 1796356457,
+        "verification_detail": "reusable_credit_verified:2.000000usd"
+      },
+      "payload_sha256": "2a679e92386bb65b369f6fde4eb28226b54b0f2fc49459eef9c432241861839b",
+      "postage_id": "pst_dda050ccb4d35e1674422b0f",
+      "prev_hash": "7ad95520ed7cb02883cca1fc75ac82ede095dcd2cfa8bc4e2c20aa429918c8b0",
+      "proof_sha256": "9f2b13eeecc8662bb6769b6d9ce4a862d69a2e046f055c07bca9d7d4a990f5b2",
+      "rail": "reusable_credit",
+      "recipient_id": "founder@sovereign.example",
+      "schema_version": "tax-anyattention.receipt.v1",
+      "sender_id": "alice@github.com",
+      "seq": 5
+    },
+    {
+      "amount_micro_usd": 2000000,
+      "amount_usd_exact": "2.000000",
+      "created_at_unix": 1796360057,
+      "event_hash": "34a96f5eec9b1924bdf9c8f430e07133e46f6f1720c816637edc5a72156d4fc9",
+      "event_type": "AUTO_REFUND_SLA",
+      "gate_key_id": "tax-gate-gen1-ed25519",
+      "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+      "gate_signature_hex": "45101ec00dc63f32f6983fc78825ff319f560f79f7a3f36f1054b0bdbbaef3284098827353264ea1d1461e1040c27959d439892541558ad7f96a13befe0f4c0c",
+      "metadata": {
+        "admission_receipt_hash": "9cf2a7832814ecd7cd2acfd43b1f56b8a1013d796621c1670d338ce8e392ac33",
+        "reason": "sla_deadline_exceeded_auto_refund",
+        "refund_mode": "n/a",
+        "settlement_status": "AUTO_REFUNDED_SLA",
+        "verdict": "EXPIRED_UNREAD"
+      },
+      "payload_sha256": "2a679e92386bb65b369f6fde4eb28226b54b0f2fc49459eef9c432241861839b",
+      "postage_id": "pst_dda050ccb4d35e1674422b0f",
+      "prev_hash": "9cf2a7832814ecd7cd2acfd43b1f56b8a1013d796621c1670d338ce8e392ac33",
+      "proof_sha256": "9f2b13eeecc8662bb6769b6d9ce4a862d69a2e046f055c07bca9d7d4a990f5b2",
+      "rail": "reusable_credit",
+      "recipient_id": "founder@sovereign.example",
+      "schema_version": "tax-anyattention.receipt.v1",
+      "sender_id": "alice@github.com",
+      "seq": 6
+    }
+  ],
+  "receipts_count": 6,
+  "recipient_attestation": {
+    "active_queue_depth": 0,
+    "chain_tip_hash": "34a96f5eec9b1924bdf9c8f430e07133e46f6f1720c816637edc5a72156d4fc9",
+    "gate_public_key_hex": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+    "historical_valuable_refund_rate": 0.5,
+    "noise_forfeited_count": 1,
+    "recipient_id": "founder@sovereign.example",
+    "sla_auto_refunded_count": 1,
+    "total_admitted": 3,
+    "total_forfeited_treasury_usd": 2.57,
+    "total_pending_stake_usd": 0.0,
+    "total_refunded_or_credited_usd": 4.0,
+    "valuable_refunded_count": 1
+  },
+  "schema_version": "tax-anyattention.e2e-proof.v1",
+  "steps_executed": 8,
+  "transcript": [
+    {
+      "dynamic_postage_usd": 2.0,
+      "http_status": 402,
+      "quote_id": "qt_8753da48e2e18bea8065d255",
+      "step": "1_alice_unpaid_http402"
+    },
+    {
+      "admission_receipt_hash": "12ca0c65f7a3e23ca6d37173df3dab6dd8d2f802ad81c20745e3cbe4e29e16ed",
+      "dynamic_postage_usd": 2.0,
+      "http_status": 200,
+      "postage_id": "pst_a0c65780ac729b25866d4aaa",
+      "step": "2_alice_x402_admitted"
+    },
+    {
+      "dynamic_postage_usd": 2.568051,
+      "http_status": 402,
+      "queue_depth": 1,
+      "quote_id": "qt_d1938b92ccbf4722a235a6b0",
+      "step": "3_spammer_bob_congestion_http402"
+    },
+    {
+      "admission_receipt_hash": "59f0836e0619b44b136da4933f3bdcf0de5093eecaf7fc6287382b63aa096984",
+      "dynamic_postage_usd": 2.57,
+      "http_status": 200,
+      "postage_id": "pst_a87782817e2374a742fe5f31",
+      "step": "4_spammer_bob_creem_admitted"
+    },
+    {
+      "http_status": 200,
+      "refund_or_forfeit_settlement_hash": "8e592be224d8d068e081781b200460f0db5aad9ee59ad3d63abb1cdc1715872a",
+      "step": "5_alice_valuable_credit_refund",
+      "verdict": "CREDITED"
+    },
+    {
+      "http_status": 200,
+      "refund_or_forfeit_settlement_hash": "7ad95520ed7cb02883cca1fc75ac82ede095dcd2cfa8bc4e2c20aa429918c8b0",
+      "step": "6_bob_noise_forfeited",
+      "verdict": "FORFEITED"
+    },
+    {
+      "admission_receipt_hash": "9cf2a7832814ecd7cd2acfd43b1f56b8a1013d796621c1670d338ce8e392ac33",
+      "http_status": 200,
+      "postage_id": "pst_dda050ccb4d35e1674422b0f",
+      "step": "7_alice_reuses_refunded_credit"
+    },
+    {
+      "http_status": 200,
+      "settlement_hash": "34a96f5eec9b1924bdf9c8f430e07133e46f6f1720c816637edc5a72156d4fc9",
+      "step": "8_sla_timeout_auto_refund",
+      "swept_count": 1
+    }
+  ]
+}

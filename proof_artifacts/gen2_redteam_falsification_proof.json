@@ -1,0 +1,45 @@
+{
+  "defects_falsified_and_fixed": 7,
+  "generated_at_utc": "2026-12-04T02:49:05Z",
+  "min_unconditional_deterrence_base_usd_for_whale": 3.247423,
+  "omniscient_stopping_whale_at_safe_base": {
+    "first_message_ev_usd": -0.150793,
+    "horizon_final_cumulative_ev_usd": -1661739.573635,
+    "max_achievable_ev_usd": 0.0,
+    "optimal_burst_size_k_star": 0,
+    "spammer_name": "high_ticket_sybil_dripper",
+    "strictly_deterred_at_k0": true
+  },
+  "omniscient_stopping_zero_cost_bot_at_base_2": {
+    "first_message_ev_usd": -0.96,
+    "horizon_final_cumulative_ev_usd": -1660341.838053,
+    "max_achievable_ev_usd": 0.0,
+    "optimal_burst_size_k_star": 0,
+    "spammer_name": "zero_cost_omniscient_bot",
+    "strictly_deterred_at_k0": true
+  },
+  "report_sha256": "b1efbba51c5caab4ca790d3eee87c6d854201c4dc55f2249e0e1b55098310242",
+  "schema_version": "tax-anyattention.gen2-redteam-falsification.v1",
+  "sybil_drip_with_spam_pressure_window": {
+    "ci99_upper_usd": -14.031077,
+    "episodes": 2000,
+    "mean_episode_profit_usd": -216.231627,
+    "mean_profit_per_msg_usd": -14.415442,
+    "messages_simulated": 30000,
+    "spammer_name": "high_ticket_sybil_dripper",
+    "sybil_drip_crushed": true,
+    "treasury_captured_usd": 525679.4584,
+    "use_spam_pressure_window": true
+  },
+  "sybil_drip_without_spam_pressure_window": {
+    "ci99_upper_usd": 1.453065,
+    "episodes": 2000,
+    "mean_episode_profit_usd": 17.543102,
+    "mean_profit_per_msg_usd": 1.16954,
+    "messages_simulated": 30000,
+    "spammer_name": "high_ticket_sybil_dripper",
+    "sybil_drip_crushed": false,
+    "treasury_captured_usd": 58130.0,
+    "use_spam_pressure_window": false
+  }
+}

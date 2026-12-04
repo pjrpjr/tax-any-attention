@@ -1,0 +1,12 @@
+{
+  "default_branch": "main",
+  "fetched_at_utc": "2026-12-04T10:10:31Z",
+  "full_name": "coinbase/x402",
+  "http_status": 200,
+  "license_spdx": "Apache-2.0",
+  "pushed_at": "2026-12-03T19:37:16Z",
+  "raw_bytes": 16770,
+  "raw_sha256": "308d8d355a68e05e4dac90662c2dec223fd9aa817823adbfae89efcba97ad642",
+  "source_url": "https://api.github.com/repos/coinbase/x402",
+  "stargazers_count": 188
+}
